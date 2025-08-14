@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+}
+
+h1 {
+    text-align: center;
+}
+
+input[type=text], input[type=email] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+input[type=submit] {
+    background-color: #4CAF50;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+input[type=submit]:hover {
+    background-color: #45a049;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.actions {
+    text-align: center;
+}
+
+.actions button {
+    margin: 0 5px;
+}
+
+.modify-btn {
+    background-color: #645abd;
+            color: white;
+            padding: 10px 14px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+}
+
+.add-btn {
+    background-color: #e06b6b;
+            color: white;
+            padding: 10px 14px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+}
+.moyenne{
+    background-color: #f2f2f2
+
+}
+.resultaMoy{
+    font-weight: bold;
+}
+ 
+.active {
+    font-size: 20;
+    justify-content: center;
+   
+  }
+  .coleut-menu{
+    color: blue !important; 
+    font-weight: bold;
+  
+  }
+  .coleur{
+    
+    font-weight: bold;
+  
+  }
+  .hover-text-blue:hover {
+    color: rgb(194, 194, 214) !important;
+  }
+  .marge{
+    margin-top: 70px;
+  }
+  .login-container button {
+    display: block;
+    margin: 0 auto;
+  }
